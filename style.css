@@ -758,32 +758,68 @@ footer strong {
         min-height: 130px;
     }
 }
+
 /* GENDER AND SOCIETY SECTION */
 
-#gender-society {
+#gender-society,
+#identity {
     scroll-margin-top: 100px;
 }
 
-#gender-society .section-heading {
-    margin-bottom: 30px;
-}
+/* IDENTITY AND SOCIAL EXPECTATIONS */
 
-#gender-society .card {
+#identity .card {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+#identity .card:hover,
 #gender-society .card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(23, 43, 42, .09);
 }
 
+#identity .card h3,
 #gender-society .card h3 {
     margin-bottom: 12px;
 }
 
+#identity .card p,
 #gender-society .card p {
     line-height: 1.7;
 }
 
-#gender-society .gender {
-    margin-top: 30px;
+#identity .topic-icon {
+    background: var(--lime);
+    color: var(--green);
+}
+
+#identity .callout {
+    margin-top: 22px;
+}
+
+/* NAVIGATION IMPROVEMENTS */
+
+.nav-links a {
+    transition: color .2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--green2);
+    text-decoration: none;
+}
+
+/* RESPONSIVE NAVIGATION */
+
+@media (max-width: 1050px) {
+    .nav-links {
+        gap: 12px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 850px) {
+    .nav-links {
+        gap: 15px;
+        font-size: 13px;
+    }
 }
